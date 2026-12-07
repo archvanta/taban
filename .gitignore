@@ -1,0 +1,4 @@
+node_modules/
+gallery-preview.jpg
+render-gallery.cjs
+verify-site.cjs
